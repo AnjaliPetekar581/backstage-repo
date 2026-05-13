@@ -4494,7 +4494,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@backstage/plugin-auth-backend-module-github-provider@npm:^0.2.0, @backstage/plugin-auth-backend-module-github-provider@npm:^0.2.1":
+"@backstage/plugin-auth-backend-module-github-provider@npm:^0.2.1":
   version: 0.2.4
   resolution: "@backstage/plugin-auth-backend-module-github-provider@npm:0.2.4"
   dependencies:
@@ -4514,6 +4514,18 @@ __metadata:
     passport-github2: "npm:^0.1.12"
     zod: "npm:^3.22.4"
   checksum: 10c0/807ecae9a18067ae25ceeba19d50a465e00fa919f978b32fa46412f008f1b3dd0302f0edc74c46dafcbd297695429c9826fb8c4dbc55a558032bd046f3e22246
+  languageName: node
+  linkType: hard
+
+"@backstage/plugin-auth-backend-module-github-provider@npm:^0.5.2":
+  version: 0.5.2
+  resolution: "@backstage/plugin-auth-backend-module-github-provider@npm:0.5.2"
+  dependencies:
+    "@backstage/backend-plugin-api": "npm:^1.9.0"
+    "@backstage/plugin-auth-node": "npm:^0.7.0"
+    passport-github2: "npm:^0.1.12"
+    zod: "npm:^3.25.76 || ^4.0.0"
+  checksum: 10c0/ef792740cd19f22d0356b82c13f04267151922bb6e1de9eea11345267f0b137e198470b22728c029108c5c5fdbab6a2475c6f5559dcc2e6f85b966691f966dcd
   languageName: node
   linkType: hard
 
@@ -17201,7 +17213,7 @@ __metadata:
     "@backstage/config": "npm:^1.2.0"
     "@backstage/plugin-app-backend": "npm:^0.3.74"
     "@backstage/plugin-auth-backend": "npm:^0.23.0"
-    "@backstage/plugin-auth-backend-module-github-provider": "npm:^0.2.0"
+    "@backstage/plugin-auth-backend-module-github-provider": "npm:^0.5.2"
     "@backstage/plugin-auth-backend-module-guest-provider": "npm:^0.2.0"
     "@backstage/plugin-auth-node": "npm:^0.5.2"
     "@backstage/plugin-catalog-backend": "npm:^1.26.0"
