@@ -31,7 +31,7 @@ backend.add(import('@backstage/plugin-scaffolder-backend/alpha'));
  
 backend.add(import('@backstage/plugin-techdocs-backend/alpha'));
 
-// audit plugin - MUST be before scaffolder and catalog
+// audit plugin - MUST be before scaffolder and catalog 
   backend.add(import('@backstage/plugin-audit-log-backend/alpha'));
 
  
